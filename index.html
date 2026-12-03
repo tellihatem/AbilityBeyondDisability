@@ -1017,6 +1017,13 @@
       .modal-content { max-height: 90vh; }
       .modal-header h2 { font-size: 24px; }
       .gallery-modal-grid { grid-template-columns: 1fr; }
+      /* The five nav links (all placeholders for now) are wider than a phone
+         and pushed the whole page to a 699px layout. Hide them; the
+         "join us" button stays. */
+      .nav-links { display: none; }
+      /* The newsletter's decorative blob sticks out past the right edge;
+         mobile Chrome counted it and zoomed the page out to fit. */
+      html { overflow-x: clip; }
     }
   </style>
 </head>
